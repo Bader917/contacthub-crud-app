@@ -1,0 +1,494 @@
+:root {
+    --color-red-50: oklch(97.1% .013 17.38);
+    --color-red-500: oklch(63.7% .237 25.331);
+    --color-red-600: oklch(57.7% .245 27.325);
+    --color-orange-50: oklch(98% .016 73.684);
+    --color-orange-100: oklch(95.4% .038 75.164);
+    --color-orange-200: oklch(90.1% .076 70.697);
+    --color-orange-500: oklch(70.5% .213 47.604);
+    --color-orange-600: oklch(64.6% .222 41.116);
+    --color-orange-700: oklch(55.3% .195 38.402);
+    --color-amber-50: oklch(98.7% .022 95.277);
+    --color-amber-100: oklch(96.2% .059 95.617);
+    --color-amber-200: oklch(92.4% .12 95.746);
+    --color-amber-400: oklch(82.8% .189 84.429);
+    --color-amber-500: oklch(76.9% .188 70.08);
+    --color-amber-700: oklch(55.5% .163 48.998);
+    --color-lime-100: oklch(96.7% .067 122.328);
+    --color-lime-200: oklch(93.8% .127 124.321);
+    --color-lime-700: oklch(53.2% .157 131.589);
+    --color-green-100: oklch(96.2% .044 156.743);
+    --color-green-200: oklch(92.5% .084 155.995);
+    --color-green-700: oklch(52.7% .154 150.069);
+    --color-emerald-50: oklch(97.9% .021 166.113);
+    --color-emerald-100: oklch(95% .052 163.051);
+    --color-emerald-500: oklch(69.6% .17 162.48);
+    --color-emerald-600: oklch(59.6% .145 163.225);
+    --color-teal-100: oklch(95.3% .051 180.801);
+    --color-teal-200: oklch(91% .096 180.426);
+    --color-teal-600: oklch(60% .118 184.704);
+    --color-teal-700: oklch(51.1% .096 186.391);
+    --color-cyan-100: oklch(95.6% .045 203.388);
+    --color-cyan-200: oklch(91.7% .08 205.041);
+    --color-cyan-500: oklch(71.5% .143 215.221);
+    --color-cyan-700: oklch(52% .105 223.128);
+    --color-sky-100: oklch(95.1% .026 236.824);
+    --color-sky-200: oklch(90.1% .058 230.902);
+    --color-sky-700: oklch(50% .134 242.749);
+    --color-blue-100: oklch(93.2% .032 255.585);
+    --color-blue-200: oklch(88.2% .059 254.128);
+    --color-blue-400: oklch(70.7% .165 254.624);
+    --color-blue-500: oklch(62.3% .214 259.815);
+    --color-blue-600: oklch(54.6% .245 262.881);
+    --color-blue-700: oklch(48.8% .243 264.376);
+    --color-indigo-50: oklch(96.2% .018 272.314);
+    --color-indigo-100: oklch(93% .034 272.788);
+    --color-indigo-200: oklch(87% .065 274.039);
+    --color-indigo-500: oklch(58.5% .233 277.117);
+    --color-indigo-600: oklch(51.1% .262 276.966);
+    --color-indigo-700: oklch(45.7% .24 277.023);
+    --color-violet-50: oklch(96.9% .016 293.756);
+    --color-violet-100: oklch(94.3% .029 294.588);
+    --color-violet-200: oklch(89.4% .057 293.283);
+    --color-violet-500: oklch(60.6% .25 292.717);
+    --color-violet-600: oklch(54.1% .281 293.009);
+    --color-violet-700: oklch(49.1% .27 292.581);
+    --color-purple-100: oklch(94.6% .033 307.174);
+    --color-purple-200: oklch(90.2% .063 306.703);
+    --color-purple-600: oklch(55.8% .288 302.321);
+    --color-purple-700: oklch(49.6% .265 301.924);
+    --color-fuchsia-100: oklch(95.2% .037 318.852);
+    --color-fuchsia-200: oklch(90.3% .076 319.62);
+    --color-fuchsia-500: oklch(66.7% .295 322.15);
+    --color-fuchsia-700: oklch(51.8% .253 323.949);
+    --color-pink-600: oklch(59.2% .249 .584);
+    --color-rose-50: oklch(96.9% .015 12.422);
+    --color-rose-100: oklch(94.1% .03 12.58);
+    --color-rose-200: oklch(89.2% .058 10.001);
+    --color-rose-500: oklch(64.5% .246 16.439);
+    --color-rose-600: oklch(58.6% .253 17.585);
+    --color-rose-700: oklch(51.4% .222 16.935);
+    --color-slate-100: oklch(96.8% .007 247.896);
+    --color-slate-200: oklch(92.9% .013 255.508);
+    --color-slate-700: oklch(37.2% .044 257.287);
+    --color-gray-50: oklch(98.5% .002 247.839);
+    --color-gray-100: oklch(96.7% .003 264.542);
+    --color-gray-200: oklch(92.8% .006 264.531);
+    --color-gray-300: oklch(87.2% .01 258.338);
+    --color-gray-400: oklch(70.7% .022 261.325);
+    --color-gray-500: oklch(55.1% .027 264.364);
+    --color-gray-600: oklch(44.6% .03 256.802);
+    --color-gray-700: oklch(37.3% .034 259.733);
+    --color-gray-900: oklch(21% .034 264.665);
+    --color-white: oklch(100% 0.00011 271.152);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 4rem;
+}
+
+.fs-7 {
+    font-size: .750rem;
+}
+
+.fw-500 {
+    font-weight: 500;
+}
+
+.fw-600 {
+    font-weight: 600 !important;
+}
+
+header {
+    top: 0;
+    z-index: 1;
+    backdrop-filter: blur(20px);
+    background-color: color-mix(in oklab, var(--color-white) 70%, transparent);
+}
+
+header .main-header-logo .main-logo {
+    width: 3rem;
+    height: 3rem;
+    background: linear-gradient(to right, #7f22fe, #4f39f6);
+    border-radius: .75rem;
+}
+
+header .main-header-logo p {
+    color: var(--color-gray-500);
+}
+
+header .main-header-logo h1 .main-headig-span {
+    color: #7f22fe;
+}
+
+header .add-contact {
+    border: none;
+    background: linear-gradient(to right, #7f22fe, #4f39f6);
+    border-radius: .5rem;
+    transition: all 0.5s ease
+}
+
+header .navbar-nav .add-contact:hover {
+    transform: translateY(-6px);
+    box-shadow: #7e22fe96 0px 2px 10px, #7e22feb9 0px 2px 10px;
+}
+
+header .navbar-nav .notice,
+header .navbar-nav .setting {
+    width: 2.5rem;
+    height: 2.5rem;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+    color: var(--color-gray-500);
+    border-radius: 0.50rem;
+}
+
+header .navbar-nav .notice:hover,
+header .navbar-nav .setting:hover {
+    background-color: var(--color-gray-300);
+}
+
+header .navbar-nav .setting .fa-gear,
+header .navbar-nav .notice .fa-bell {
+    transition: color 0.5s ease;
+}
+
+header .navbar-nav .setting:hover .fa-gear,
+header .navbar-nav .notice:hover .fa-bell {
+    color: var(--color-gray-600);
+}
+
+header .navbar-nav .account-image img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.75rem;
+    border: 3px solid #7f22fe;
+}
+
+/* Start Style Contact Cards */
+
+.contact-cards .contact-card {
+    box-shadow: #00000005 0px 1px 3px 0px, #1b1f2326 0px 0px 0px 1px;
+}
+
+.contact-cards .contact-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.5rem;
+}
+
+.contact-cards .user-img-box {
+    width: 3rem;
+    height: 3rem;
+    position: relative;
+}
+
+.contact-cards .phone-icon {
+    width: 2rem;
+    height: 2rem;
+    background-color: var(--color-green-100);
+}
+
+.contact-cards .phone-icon svg {
+    color: var(--color-green-700) !important;
+}
+
+.contact-cards .email-icon {
+    width: 2rem;
+    height: 2rem;
+    background-color: var(--color-violet-50);
+}
+
+.contact-cards .email-icon svg {
+    color: var(--color-violet-600) !important;
+}
+
+.contact-cards .contact-data svg {
+    color: var(--color-gray-400);
+    cursor: pointer;
+}
+
+
+.contact-cards .total-contact-icon {
+    background: linear-gradient(to right, #2b7fff, #155dfb);
+}
+
+.contact-cards .favorites-contact-icon {
+    background: linear-gradient(to right, #ffb900, #ff6900);
+}
+
+.contact-cards .emergency-contact-icon {
+    background: linear-gradient(to right, #ff2056, #e7000b);
+}
+
+/* End Style Contact Cards */
+
+/* Start Code Main Contact */
+
+.main-contact p {
+    font-weight: 500;
+    color: var(--color-gray-500);
+}
+
+.main-contact .search-box input {
+    padding-inline: 2rem;
+    padding-block: 0.4rem;
+    border: 2px solid #dddddd;
+}
+
+.main-contact .search-box input::placeholder {
+    color: var(--color-gray-400);
+    font-size: 1.25rem;
+}
+
+.main-contact .search-box input:focus {
+    border: 2px solid #8e51ff;
+    outline: none;
+}
+
+.main-contact .search-box .fa-magnifying-glass {
+    top: 0.75rem;
+    left: 0.50rem;
+    color: var(--color-gray-400);
+}
+
+.main-contact .contact-data-info .contact-zero-icon {
+    width: 4rem;
+    height: 4rem;
+    background-color: var(--color-gray-100);
+}
+
+.main-contact .contact-data-info .contact-zero-icon svg {
+    color: var(--color-gray-300);
+}
+
+.main-contact .favorites-data .favorites-contact-card {
+    background-color: var(--color-orange-50);
+}
+
+.main-contact .emergency-data .emergency-contact-card {
+    background-color: var(--color-rose-50);
+}
+
+/* End Code Main Contact */
+
+.mail-box .mail-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: var(--color-violet-100);
+}
+
+.mail-box .mail-icon svg {
+    color: var(--color-violet-500);
+}
+
+.adress-box .adress-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: var(--color-green-200);
+}
+
+.adress-box .adress-icon svg {
+    color: var(--color-green-700);
+}
+
+.contact-data-info .delete-btn,
+.contact-data-info .set-update-btn {
+    border: none;
+    transition: all 0.5s ease;
+}
+
+.contact-data-info .delete-btn:hover,
+.contact-data-info .set-update-btn:hover {
+    background-color: var(--color-gray-300);
+}
+
+.fav-em-btn {
+    border: none;
+}
+
+/* Start Style Modle Box Content */
+.contact-model-box {
+    inset: 0;
+    z-index: 1;
+}
+
+.contact-model-box .overlay {
+    background-color: color-mix(in oklab, var(--color-gray-900) 60%, transparent);
+    backdrop-filter: blur(4px);
+}
+
+.contact-model-box .close-button {
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+
+.contact-model-box .close-button svg {
+    color: #ff2056;
+}
+
+.contact-model-box form .profile-photo {
+    width: 5rem;
+    height: 5rem;
+    background: linear-gradient(to right, #2b7fff, #155dfb);
+}
+
+.contact-model-box form .photo-label {
+    background-color: var(--color-gray-300);
+    cursor: pointer;
+}
+
+.contact-model-box form .photo-label svg,
+.contact-model-box form .photo-label span {
+    color: var(--color-gray-600);
+}
+
+.contact-model-box form .validation-msg {
+    display: none;
+    color: var(--color-red-500);
+}
+
+.contact-model-box .contact-box {
+    height: 90vh;
+    scrollbar-width: none;
+}
+
+.contact-model-box .contact-close-button {
+    border: none;
+    background-color: transparent;
+    color: var(--color-gray-500);
+    transition: all 0.3s ease;
+}
+
+.contact-model-box .contact-close-button:hover {
+    color:#e7000b;
+    background-color: var(--color-gray-200);
+}
+
+.contact-model-box .contact-photo {
+    width: 6rem;
+    height: 6rem;
+}
+
+.contact-model-box .contact-photo .user-live-photo {
+    object-fit: scale-down;
+}
+
+
+.contact-model-box .photo-input {
+    background-color: var(--color-gray-100);
+}
+
+.contact-model-box .photo-input label {
+    cursor: pointer;
+    color: var(--color-gray-600);
+}
+
+.contact-model-box .input-data-info .reqier-icon {
+    color: red;
+}
+
+.contact-model-box form .form-control:focus {
+    box-shadow: none;
+    border-color: var(--color-purple-600);
+}
+
+.contact-model-box form .input-data-info .groupe-label {
+    cursor: pointer;
+}
+
+.contact-model-box form .input-data-info .note-input {
+    height: 5rem;
+    resize: none;
+}
+
+.contact-model-box form .form-check-input {
+    box-shadow: none;
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 1px solid #3f3f3f;
+}
+
+.contact-model-box form .form-check label {
+    cursor: pointer;
+}
+
+.contact-model-box form .form-check .fa-star {
+    color: var(--color-amber-400);
+}
+
+.contact-model-box form .form-check .fa-heart-pulse {
+    color: var(--color-red-500);
+}
+
+.contact-model-box form .form-check-input:checked {
+    box-shadow: none;
+}
+
+.contact-model-box form .btn {
+    border: none;
+}
+
+.contact-model-box form .cancel-button {
+    background-color: var(--color-gray-300);
+}
+
+.contact-model-box form .save-button {
+    background: linear-gradient(to right, #2b7fff, #155dfb);
+    
+}
+/* End Style Modle Box Content */
+
+/* Some Style To Favorites Users And Emergency Users */
+.user-img-box {
+    width: 60px;
+    height: 60px;
+}
+
+.user-img-box img {
+    object-fit: cover;
+}
+
+.fav-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #ffc107;
+    color: #fff;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.eme-badge {
+    position: absolute;
+    bottom: -6px;
+    right: -6px;
+    background: #dc3545;
+    color: #fff;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.users-groupe-box {
+    width: 5rem;
+    text-align: center;
+    font-weight: 500;
+    background-color: var(--color-violet-100);
+    border-radius: 0.5rem;
+}
+/* Some Style To Favorites Users And Emergency Users */
